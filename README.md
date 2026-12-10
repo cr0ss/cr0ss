@@ -3,16 +3,14 @@
   <img src="assets/banner-light.svg" width="840" alt="Artem Shymko, Senior Software Engineer and Technical Consultant based in Belgium, working remotely worldwide. 16+ years building enterprise-grade web platforms: AI-powered applications, Drupal, full-stack development and cloud architecture. Available for new projects.">
 </picture>
 
-**Portfolio:** [artemshymko.com](https://artemshymko.com/) · Available for new projects
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
   <img src="assets/stack-light.svg" width="840" alt="What I work with: AI in practice with the OpenAI and Anthropic APIs; Drupal custom modules, theming, headless builds and migrations; PHP, .NET, Python, Node.js, TypeScript, React, Next.js and Vue; AWS, Google Cloud, Azure, Docker, Kubernetes and Terraform.">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img src="assets/activity-light.svg" width="840" alt="GitHub activity: contribution totals, the last year's contribution calendar and contributions per year.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/history-dark.svg">
+  <img src="assets/history-light.svg" width="840" alt="Contributions per year on GitHub since 2010.">
 </picture>
 
 ## Selected clients
@@ -32,7 +30,4 @@ All projects: [drupal.org/u/cr0ss](https://www.drupal.org/u/cr0ss)
 
 ## Get in touch
 
-- Website: [artemshymko.com](https://artemshymko.com/)
-- LinkedIn: [linkedin.com/in/itwebcross](https://www.linkedin.com/in/itwebcross/)
-- Drupal.org: [drupal.org/u/cr0ss](https://www.drupal.org/u/cr0ss)
-- Email: [itwebcross@gmail.com](mailto:itwebcross@gmail.com)
+[artemshymko.com](https://artemshymko.com/) · [LinkedIn](https://www.linkedin.com/in/itwebcross/) · [Drupal.org](https://www.drupal.org/u/cr0ss) · [itwebcross@gmail.com](mailto:itwebcross@gmail.com)
