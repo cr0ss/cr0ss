@@ -1,17 +1,19 @@
-# Artem Shymko
-
-Senior Software Engineer & Technical Consultant, based in Belgium and working remotely worldwide.
-
-For 16+ years I've built enterprise-grade web platforms for universities, financial media, law firms, NGOs and government: AI-powered applications, Drupal, full-stack development and cloud architecture.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="840" alt="Artem Shymko, Senior Software Engineer and Technical Consultant based in Belgium, working remotely worldwide. 16+ years building enterprise-grade web platforms: AI-powered applications, Drupal, full-stack development and cloud architecture. Available for new projects.">
+</picture>
 
 **Portfolio:** [artemshymko.com](https://artemshymko.com/) · Available for new projects
 
-## What I work on
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="840" alt="What I work with: AI in practice with the OpenAI and Anthropic APIs; Drupal custom modules, theming, headless builds and migrations; PHP, .NET, Python, Node.js, TypeScript, React, Next.js and Vue; AWS, Google Cloud, Azure, Docker, Kubernetes and Terraform.">
+</picture>
 
-- **AI in practice**: AI is part of my daily engineering workflow, from design and coding to review and delivery, and I build LLM-powered features with the OpenAI and Anthropic APIs
-- **Drupal and CMS platforms**: custom modules, theming, headless builds and large migrations
-- **Full-stack development**: PHP, .NET, Python, Node.js and TypeScript on the back end; React, Next.js and Vue on the front end
-- **Cloud and architecture**: AWS, Google Cloud, Azure, Docker, Kubernetes, Terraform and microservices
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <img src="assets/activity-light.svg" width="840" alt="GitHub activity: contribution totals, the last year's contribution calendar and contributions per year.">
+</picture>
 
 ## Selected clients
 
