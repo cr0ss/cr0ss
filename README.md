@@ -16,11 +16,11 @@
 ## Latest writing
 
 <!-- writing:start -->
+- [Next.js 16 Pages Router to App Router for a decoupled Drupal site](https://artemshymko.com/articles/drupal-nextjs-pages-router-to-app-router-migration/) · 10 Dec 2026
+- [OpenSearch tiered sort with a seeded random order inside each tier](https://artemshymko.com/articles/opensearch-tiered-sort-seeded-random-order/) · 10 Dec 2026
 - [Stop crawlers looping through Drupal facet URLs and password reset links](https://artemshymko.com/articles/drupal-facet-crawl-trap-robots-txt/) · 9 Dec 2026
 - [OpenSearch bool query: empty should with minimum_should_match matches nothing](https://artemshymko.com/articles/opensearch-empty-should-minimum-should-match/) · 9 Dec 2026
 - [Checking a domain exists with DNS in .NET: fall back to www and MX](https://artemshymko.com/articles/checking-a-domain-exists-with-dns-dotnet/) · 8 Dec 2026
-- [A Composer patch half-applies after a Drupal module release: pin it](https://artemshymko.com/articles/composer-patch-half-applies-pin-drupal-module/) · 8 Dec 2026
-- [Next.js 16 cacheLife stale: why visitors still see old pages](https://artemshymko.com/articles/nextjs-cachelife-stale-client-router-cache/) · 8 Dec 2026
 <!-- writing:end -->
 
 More on [Drupal](https://artemshymko.com/articles/topics/drupal/) · [.NET](https://artemshymko.com/articles/topics/dotnet/) · [Next.js](https://artemshymko.com/articles/topics/nextjs/) · [LLM](https://artemshymko.com/articles/topics/llm/) · [Caching](https://artemshymko.com/articles/topics/caching/) · [all articles](https://artemshymko.com/articles/)
