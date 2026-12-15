@@ -16,11 +16,11 @@
 ## Latest writing
 
 <!-- writing:start -->
+- [Replaced Drupal image still stale in Next.js? Version the file URL](https://artemshymko.com/articles/drupal-replaced-image-stale-nextjs-image-cache/) · 14 Dec 2026
+- [NextAuth refresh token rotation in the App Router: refresh on update](https://artemshymko.com/articles/nextauth-refresh-token-rotation-app-router/) · 14 Dec 2026
+- [Salesforce Suite push queue gives up after push_retries: report it](https://artemshymko.com/articles/salesforce-suite-push-queue-dead-letters/) · 14 Dec 2026
 - [Adding Langfuse prompt variables without breaking older versions](https://artemshymko.com/articles/add-langfuse-prompt-variables-without-breaking-versions/) · 11 Dec 2026
 - [Salesforce Suite pull retried forever on a duplicate Drupal email](https://artemshymko.com/articles/salesforce-pull-retries-forever-duplicate-drupal-email/) · 11 Dec 2026
-- [Testing Drupal to Next.js revalidation end to end with Cypress](https://artemshymko.com/articles/testing-drupal-nextjs-revalidation-with-cypress/) · 11 Dec 2026
-- [Next.js 16 Pages Router to App Router for a decoupled Drupal site](https://artemshymko.com/articles/drupal-nextjs-pages-router-to-app-router-migration/) · 10 Dec 2026
-- [OpenSearch tiered sort with a seeded random order inside each tier](https://artemshymko.com/articles/opensearch-tiered-sort-seeded-random-order/) · 10 Dec 2026
 <!-- writing:end -->
 
 More on [Drupal](https://artemshymko.com/articles/topics/drupal/) · [.NET](https://artemshymko.com/articles/topics/dotnet/) · [Next.js](https://artemshymko.com/articles/topics/nextjs/) · [LLM](https://artemshymko.com/articles/topics/llm/) · [Caching](https://artemshymko.com/articles/topics/caching/) · [all articles](https://artemshymko.com/articles/)
