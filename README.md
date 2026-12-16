@@ -16,11 +16,11 @@
 ## Latest writing
 
 <!-- writing:start -->
+- [Drupal /index.php/ URLs leak into cached links: redirect them early](https://artemshymko.com/articles/drupal-index-php-urls-cached-links-redirect/) · 15 Dec 2026
+- [Renew a next-drupal OAuth token early and retry once on 401](https://artemshymko.com/articles/next-drupal-oauth-token-early-renewal-401-retry/) · 15 Dec 2026
 - [Replaced Drupal image still stale in Next.js? Version the file URL](https://artemshymko.com/articles/drupal-replaced-image-stale-nextjs-image-cache/) · 14 Dec 2026
 - [NextAuth refresh token rotation in the App Router: refresh on update](https://artemshymko.com/articles/nextauth-refresh-token-rotation-app-router/) · 14 Dec 2026
 - [Salesforce Suite push queue gives up after push_retries: report it](https://artemshymko.com/articles/salesforce-suite-push-queue-dead-letters/) · 14 Dec 2026
-- [Adding Langfuse prompt variables without breaking older versions](https://artemshymko.com/articles/add-langfuse-prompt-variables-without-breaking-versions/) · 11 Dec 2026
-- [Salesforce Suite pull retried forever on a duplicate Drupal email](https://artemshymko.com/articles/salesforce-pull-retries-forever-duplicate-drupal-email/) · 11 Dec 2026
 <!-- writing:end -->
 
 More on [Drupal](https://artemshymko.com/articles/topics/drupal/) · [.NET](https://artemshymko.com/articles/topics/dotnet/) · [Next.js](https://artemshymko.com/articles/topics/nextjs/) · [LLM](https://artemshymko.com/articles/topics/llm/) · [Caching](https://artemshymko.com/articles/topics/caching/) · [all articles](https://artemshymko.com/articles/)
