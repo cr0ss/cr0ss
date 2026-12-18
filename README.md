@@ -16,11 +16,11 @@
 ## Latest writing
 
 <!-- writing:start -->
+- [Binding flat query parameters to a validated DTO in ASP.NET Core](https://artemshymko.com/articles/aspnet-core-flat-query-parameters-validated-dto/) · 17 Dec 2026
+- [Cypress passes locally, fails in CI: waiting for Next.js hydration](https://artemshymko.com/articles/cypress-nextjs-hydration-retry-assertions/) · 17 Dec 2026
+- [Hiding a Drupal role from forms without removing it on save](https://artemshymko.com/articles/hide-drupal-role-without-removing-on-save/) · 17 Dec 2026
 - [Drupal Flag bookmarks without breaking the page cache](https://artemshymko.com/articles/drupal-flag-bookmarks-lazy-builder/) · 16 Dec 2026
 - [OpenSearch nested queries from .NET: match fields on the same object](https://artemshymko.com/articles/opensearch-nested-query-same-object-dotnet/) · 16 Dec 2026
-- [Drupal /index.php/ URLs leak into cached links: redirect them early](https://artemshymko.com/articles/drupal-index-php-urls-cached-links-redirect/) · 15 Dec 2026
-- [Renew a next-drupal OAuth token early and retry once on 401](https://artemshymko.com/articles/next-drupal-oauth-token-early-renewal-401-retry/) · 15 Dec 2026
-- [Why new URL() accepts an email address as a website URL](https://artemshymko.com/articles/url-user-info-email-as-website-validation/) · 15 Dec 2026
 <!-- writing:end -->
 
 More on [Drupal](https://artemshymko.com/articles/topics/drupal/) · [.NET](https://artemshymko.com/articles/topics/dotnet/) · [Next.js](https://artemshymko.com/articles/topics/nextjs/) · [LLM](https://artemshymko.com/articles/topics/llm/) · [Caching](https://artemshymko.com/articles/topics/caching/) · [all articles](https://artemshymko.com/articles/)
