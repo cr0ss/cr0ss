@@ -16,11 +16,11 @@
 ## Latest writing
 
 <!-- writing:start -->
+- [Debouncing Next.js revalidation webhooks into one Fastly purge](https://artemshymko.com/articles/coalesce-nextjs-revalidation-webhooks-one-cdn-purge/) · 18 Dec 2026
+- [Drupal Twig: an empty-region check with render builds forms twice](https://artemshymko.com/articles/drupal-twig-render-empty-check-builds-forms-twice/) · 18 Dec 2026
+- [Fail-closed feature flags in .NET: a cancelled lookup reads as off](https://artemshymko.com/articles/fail-closed-feature-flag-dotnet-cancelled-lookup/) · 18 Dec 2026
 - [Binding flat query parameters to a validated DTO in ASP.NET Core](https://artemshymko.com/articles/aspnet-core-flat-query-parameters-validated-dto/) · 17 Dec 2026
 - [Cypress passes locally, fails in CI: waiting for Next.js hydration](https://artemshymko.com/articles/cypress-nextjs-hydration-retry-assertions/) · 17 Dec 2026
-- [Hiding a Drupal role from forms without removing it on save](https://artemshymko.com/articles/hide-drupal-role-without-removing-on-save/) · 17 Dec 2026
-- [Drupal Flag bookmarks without breaking the page cache](https://artemshymko.com/articles/drupal-flag-bookmarks-lazy-builder/) · 16 Dec 2026
-- [OpenSearch nested queries from .NET: match fields on the same object](https://artemshymko.com/articles/opensearch-nested-query-same-object-dotnet/) · 16 Dec 2026
 <!-- writing:end -->
 
 More on [Drupal](https://artemshymko.com/articles/topics/drupal/) · [.NET](https://artemshymko.com/articles/topics/dotnet/) · [Next.js](https://artemshymko.com/articles/topics/nextjs/) · [LLM](https://artemshymko.com/articles/topics/llm/) · [Caching](https://artemshymko.com/articles/topics/caching/) · [all articles](https://artemshymko.com/articles/)
