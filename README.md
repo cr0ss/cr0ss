@@ -16,11 +16,11 @@
 ## Latest writing
 
 <!-- writing:start -->
+- [Drupal Metatag outputs two og:image tags: token plus fallback](https://artemshymko.com/articles/drupal-metatag-duplicate-og-image-tags/) · 21 Dec 2026
+- [Duplicate Drupal path aliases from Pathauto and Token menu links](https://artemshymko.com/articles/drupal-pathauto-duplicate-alias-token-menu-link/) · 21 Dec 2026
+- [Stop a slow LLM call overwriting a human edit in EF Core](https://artemshymko.com/articles/ef-core-llm-write-overwrites-human-edit/) · 21 Dec 2026
 - [Debouncing Next.js revalidation webhooks into one Fastly purge](https://artemshymko.com/articles/coalesce-nextjs-revalidation-webhooks-one-cdn-purge/) · 18 Dec 2026
 - [Drupal Twig: an empty-region check with render builds forms twice](https://artemshymko.com/articles/drupal-twig-render-empty-check-builds-forms-twice/) · 18 Dec 2026
-- [Fail-closed feature flags in .NET: a cancelled lookup reads as off](https://artemshymko.com/articles/fail-closed-feature-flag-dotnet-cancelled-lookup/) · 18 Dec 2026
-- [Binding flat query parameters to a validated DTO in ASP.NET Core](https://artemshymko.com/articles/aspnet-core-flat-query-parameters-validated-dto/) · 17 Dec 2026
-- [Cypress passes locally, fails in CI: waiting for Next.js hydration](https://artemshymko.com/articles/cypress-nextjs-hydration-retry-assertions/) · 17 Dec 2026
 <!-- writing:end -->
 
 More on [Drupal](https://artemshymko.com/articles/topics/drupal/) · [.NET](https://artemshymko.com/articles/topics/dotnet/) · [Next.js](https://artemshymko.com/articles/topics/nextjs/) · [LLM](https://artemshymko.com/articles/topics/llm/) · [Caching](https://artemshymko.com/articles/topics/caching/) · [all articles](https://artemshymko.com/articles/)
