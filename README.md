@@ -16,11 +16,11 @@
 ## Latest writing
 
 <!-- writing:start -->
+- [Drupal Commerce admin receipt ignores your theme: a theme negotiator](https://artemshymko.com/articles/drupal-commerce-receipt-admin-theme-negotiator/) · 22 Dec 2026
+- [Automating Composer security update PRs with lock-only updates](https://artemshymko.com/articles/lock-only-composer-security-update-prs/) · 22 Dec 2026
+- [A retry-safe scheduled batch of LLM calls in ASP.NET Core](https://artemshymko.com/articles/retry-safe-scheduled-llm-batch-aspnet-core/) · 22 Dec 2026
 - [Drupal Metatag outputs two og:image tags: token plus fallback](https://artemshymko.com/articles/drupal-metatag-duplicate-og-image-tags/) · 21 Dec 2026
 - [Duplicate Drupal path aliases from Pathauto and Token menu links](https://artemshymko.com/articles/drupal-pathauto-duplicate-alias-token-menu-link/) · 21 Dec 2026
-- [Stop a slow LLM call overwriting a human edit in EF Core](https://artemshymko.com/articles/ef-core-llm-write-overwrites-human-edit/) · 21 Dec 2026
-- [Debouncing Next.js revalidation webhooks into one Fastly purge](https://artemshymko.com/articles/coalesce-nextjs-revalidation-webhooks-one-cdn-purge/) · 18 Dec 2026
-- [Drupal Twig: an empty-region check with render builds forms twice](https://artemshymko.com/articles/drupal-twig-render-empty-check-builds-forms-twice/) · 18 Dec 2026
 <!-- writing:end -->
 
 More on [Drupal](https://artemshymko.com/articles/topics/drupal/) · [.NET](https://artemshymko.com/articles/topics/dotnet/) · [Next.js](https://artemshymko.com/articles/topics/nextjs/) · [LLM](https://artemshymko.com/articles/topics/llm/) · [Caching](https://artemshymko.com/articles/topics/caching/) · [all articles](https://artemshymko.com/articles/)
