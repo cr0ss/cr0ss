@@ -16,11 +16,11 @@
 ## Latest writing
 
 <!-- writing:start -->
+- [Browsers cache a 308 redirect forever: set Cache-Control in Next.js](https://artemshymko.com/articles/browsers-cache-308-redirect-nextjs-cache-control/) · 23 Dec 2026
+- [GraphQL errors in a 200 response: a typed fetch client in TypeScript](https://artemshymko.com/articles/graphql-errors-in-200-fetch-client-typescript/) · 23 Dec 2026
+- [Salesforce Suite pull keeps failing: an unloadable mapped object](https://artemshymko.com/articles/salesforce-suite-mapped-object-null-revision-pull-fails/) · 23 Dec 2026
 - [Drupal Commerce admin receipt ignores your theme: a theme negotiator](https://artemshymko.com/articles/drupal-commerce-receipt-admin-theme-negotiator/) · 22 Dec 2026
 - [Automating Composer security update PRs with lock-only updates](https://artemshymko.com/articles/lock-only-composer-security-update-prs/) · 22 Dec 2026
-- [A retry-safe scheduled batch of LLM calls in ASP.NET Core](https://artemshymko.com/articles/retry-safe-scheduled-llm-batch-aspnet-core/) · 22 Dec 2026
-- [Drupal Metatag outputs two og:image tags: token plus fallback](https://artemshymko.com/articles/drupal-metatag-duplicate-og-image-tags/) · 21 Dec 2026
-- [Duplicate Drupal path aliases from Pathauto and Token menu links](https://artemshymko.com/articles/drupal-pathauto-duplicate-alias-token-menu-link/) · 21 Dec 2026
 <!-- writing:end -->
 
 More on [Drupal](https://artemshymko.com/articles/topics/drupal/) · [.NET](https://artemshymko.com/articles/topics/dotnet/) · [Next.js](https://artemshymko.com/articles/topics/nextjs/) · [LLM](https://artemshymko.com/articles/topics/llm/) · [Caching](https://artemshymko.com/articles/topics/caching/) · [all articles](https://artemshymko.com/articles/)
