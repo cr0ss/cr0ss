@@ -16,11 +16,11 @@
 ## Latest writing
 
 <!-- writing:start -->
+- [Stop login form timing leaks in ASP.NET Core: answer first](https://artemshymko.com/articles/aspnet-core-login-form-answer-before-account-work/) · 29 Dec 2026
 - [Time-limit a .NET fan-out: CancellationTokenSource and TimeProvider](https://artemshymko.com/articles/dotnet-time-budget-cancellationtokensource-timeprovider/) · 28 Dec 2026
 - [Drupal render array shows a referenced entity: add its cache tags](https://artemshymko.com/articles/drupal-render-array-referenced-entity-cache-tags/) · 28 Dec 2026
 - [Prompt injection: send untrusted text to an LLM as one JSON object](https://artemshymko.com/articles/llm-prompt-untrusted-text-as-json-object/) · 28 Dec 2026
-- [Browsers cache a 308 redirect forever: set Cache-Control in Next.js](https://artemshymko.com/articles/browsers-cache-308-redirect-nextjs-cache-control/) · 23 Dec 2026
-- [GraphQL errors in a 200 response: a typed fetch client in TypeScript](https://artemshymko.com/articles/graphql-errors-in-200-fetch-client-typescript/) · 23 Dec 2026
+- [Validate PDF and DOCX uploads in .NET by magic bytes, not extension](https://artemshymko.com/articles/validate-pdf-docx-uploads-magic-bytes-dotnet/) · 24 Dec 2026
 <!-- writing:end -->
 
 More on [Drupal](https://artemshymko.com/articles/topics/drupal/) · [.NET](https://artemshymko.com/articles/topics/dotnet/) · [Next.js](https://artemshymko.com/articles/topics/nextjs/) · [LLM](https://artemshymko.com/articles/topics/llm/) · [Caching](https://artemshymko.com/articles/topics/caching/) · [all articles](https://artemshymko.com/articles/)
